@@ -57,12 +57,30 @@ ln -s "$PWD" ~/.dsh/local-bundles/dsh-stt-qwen-asr
 настроек; этот плагин только добавляет распознаватель. Без него регистратор
 загрузится, но нажать микрофон будет негде.
 
-## Отключение
+## Отключение и удаление
 
 Убери запись `stt-qwen-asr` из `cordis.patch.yml` и верни в `speech-to-text`
 `defaultProvider: sensevoice-local`. Это чистая правка конфигурации: код ядра
 DSH не меняется, а SenseVoice остаётся на месте и снова становится выбором по
 умолчанию.
+
+**Не удаляйте плагин кнопкой Uninstall.** Проверено: DSH убирает пакет из
+`package.json`, но оставляет строку `stt-qwen-asr` в `cordis.patch.yml`, а
+заодно выбивает из списка `@deepseek-ai/dsh-experimental-voice-input-bundle` —
+пропадает сам голосовой ввод. Оставшаяся строка указывает на несуществующий
+модуль, и на каждой сверке профиля композиция собирается заново: интерфейс
+начинает тормозить на отправке сообщения, а настройки перестают применяться
+без перезагрузки страницы. Явный признак — `cannot resolve profile bundle` в
+плашке плагина.
+
+Порядок ручного удаления:
+
+1. Убрать строку `stt-qwen-asr` из `cordis.patch.yml` и вернуть
+   `defaultProvider: sensevoice-local`.
+2. Убрать `dsh-stt-qwen-asr` из `dependencies` и из `dsh.profile.bundles` в
+   `package.json` профиля; убедиться, что `voice-input-bundle` в списке остался.
+3. `rm -f node_modules/dsh-stt-qwen-asr` и `dsh plugin --profile web install`.
+4. Перезапустить DSH.
 
 ## Проверка
 
