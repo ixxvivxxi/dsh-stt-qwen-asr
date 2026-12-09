@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Qwen ASR (Russian)",
+    "description": "Russian speech recognition through the Qwen Token Plan. Registers a second recognizer in the voice input plugin, so the built-in microphone button transcribes Russian speech, which the local SenseVoice model cannot do. The audio is sent to the Qwen cloud service; the key is taken from QWEN_TOKEN_PLAN_API_KEY in the DSH credentials. Requires the Voice Input plugin to be enabled."
+  }
+}

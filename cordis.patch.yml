@@ -1,0 +1,8 @@
+- insert:
+    - id: stt-qwen-asr
+      name: 'dsh-stt-qwen-asr'
+      config:
+        providerId: qwen-asr-cloud
+        baseURL: https://token-plan.maas.qwencloudapi.com
+        model: qwen-audio-3.0-asr-flash
+        apiKeyEnv: QWEN_TOKEN_PLAN_API_KEY
