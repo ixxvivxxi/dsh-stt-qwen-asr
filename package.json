@@ -1,7 +1,7 @@
 {
   "name": "dsh-stt-qwen-asr",
   "version": "1.0.0",
-  "description": "Russian-capable speech recognition for DeepSeek Harness through the Qwen Token Plan speech model, with the built-in microphone button.",
+  "description": "Russian speech recognition for DeepSeek Harness: registers qwen-audio-3.0-asr-flash under the stock microphone button.",
   "license": "MIT",
   "author": "Anton <ixxvivxxi@yahoo.com> (https://github.com/ixxvivxxi)",
   "repository": {
@@ -27,9 +27,7 @@
     "index.js",
     "cordis.patch.yml",
     "icon.svg",
-    "locale/*.json",
-    "docs",
-    "test"
+    "locale/*.json"
   ],
   "dsh": {
     "bundle": {
