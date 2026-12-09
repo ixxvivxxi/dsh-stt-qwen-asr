@@ -231,7 +231,7 @@ export function createProvider({
 /** Defaults for every configurable field; the profile may override any of them. */
 export const DEFAULTS = Object.freeze({
   providerId: 'qwen-asr-cloud',
-  displayName: 'Qwen ASR (русский, облако)',
+  displayName: 'Qwen ASR · внешняя модель (облако)',
   baseURL: 'https://token-plan.maas.qwencloudapi.com',
   model: 'qwen-audio-3.0-asr-flash',
   apiKeyEnv: 'QWEN_TOKEN_PLAN_API_KEY',

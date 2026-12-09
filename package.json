@@ -1,6 +1,6 @@
 {
   "name": "dsh-stt-qwen-asr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Russian speech recognition for DeepSeek Harness: registers qwen-audio-3.0-asr-flash under the stock microphone button.",
   "license": "MIT",
   "author": "Anton <ixxvivxxi@yahoo.com> (https://github.com/ixxvivxxi)",
